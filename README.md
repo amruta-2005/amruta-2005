@@ -352,6 +352,22 @@ Consistently improving my development skills through project development, algori
 
 </div>
 
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## GitHub Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amruta-2005/amruta-2005/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/amruta-2005/amruta-2005/output/github-snake.svg"/>
+  <img width="100%" alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/amruta-2005/amruta-2005/output/github-snake.svg"/>
+</picture>
+
+<sub>Turning daily contributions into continuous progress.</sub>
+
+</div>
+
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## GitHub Statistics
